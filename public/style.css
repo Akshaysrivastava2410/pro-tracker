@@ -1,0 +1,27 @@
+:root{--bg:#121820;--panel:#1c2430;--line:#2c3746;--txt:#eef2f6;--mut:#93a1b3;--good:#22ff88;--bad:#ff3b4e;--acc:#5b9bff}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--txt);font-family:"Segoe UI",system-ui,Roboto,sans-serif;padding:18px;line-height:1.45}
+header{max-width:1180px;margin:0 auto 14px}
+h1{font-size:1.7rem;letter-spacing:-.5px}header p{color:var(--mut)}
+main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(290px,1fr);gap:16px;max-width:1180px;margin:auto}
+aside{display:flex;flex-direction:column;gap:16px}
+@media(max-width:860px){main{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.stage{position:relative;aspect-ratio:4/3;background:#000;border-radius:8px;overflow:hidden}
+video,canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:scaleX(-1)}
+.msg{position:absolute;left:0;right:0;bottom:0;padding:12px 14px;font-weight:600;background:rgba(0,0,0,.65);transition:color .2s}
+.msg.good{color:var(--good)}.msg.bad{color:var(--bad)}
+.bar{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+button{background:var(--line);color:var(--txt);border:0;border-radius:6px;padding:9px 14px;font:inherit;cursor:pointer}
+button:hover{background:#3a475a}button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+button.pri{background:var(--acc);color:#06101f;font-weight:700}
+button.link{background:none;color:var(--mut);padding:6px 0;text-decoration:underline;margin-top:8px}
+label{color:var(--mut);margin-left:auto}
+.hint{color:var(--mut);margin-top:10px;font-size:.92rem}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tabs button.on{background:var(--acc);color:#06101f;font-weight:700}
+.stats{display:flex;gap:12px;margin-top:14px}
+.stats div{flex:1;background:var(--bg);border-radius:8px;padding:10px}
+small{color:var(--mut);display:block}b{font-size:2.4rem;font-weight:700;font-variant-numeric:tabular-nums}
+h3{margin-bottom:8px}table{width:100%;border-collapse:collapse;font-size:.88rem}
+th,td{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:500}

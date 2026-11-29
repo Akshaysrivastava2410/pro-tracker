@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1795933713806,
+    "date": "2026-11-29T06:28:33.807Z",
+    "exercise": "Squats",
+    "reps": 12,
+    "seconds": 124,
+    "accuracy": 100
+  },
+  {
+    "id": 1795933941802,
+    "date": "2026-11-29T06:32:21.802Z",
+    "exercise": "Bicep curls",
+    "reps": 30,
+    "seconds": 217,
+    "accuracy": 62
+  },
+  {
+    "id": 1795969652838,
+    "date": "2026-11-29T16:27:32.838Z",
+    "exercise": "Bicep curls",
+    "reps": 31,
+    "seconds": 827,
+    "accuracy": 73
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "name": "posepro-exercise-tracker",
+  "version": "1.0.0",
+  "description": "Live exercise form tracker (MediaPipe Pose + Node/Express)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2" }
+}

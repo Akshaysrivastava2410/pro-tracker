@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PosePro – Live Exercise Form Tracker</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose@0.5.1675469404/pose.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<header><h1>PosePro</h1><p>Live form correction for 4 basic exercises. Video never leaves your laptop.</p></header>
+<main>
+  <section class="card">
+    <div class="stage">
+      <video id="video" playsinline muted></video>
+      <canvas id="cv" width="640" height="480"></canvas>
+      <div id="msg" class="msg">Press Start Camera</div>
+    </div>
+    <div class="bar">
+      <button id="cam" class="pri">Start Camera</button>
+      <button id="fin">Finish &amp; Save</button>
+      <label><input type="checkbox" id="voice" checked> Voice feedback</label>
+    </div>
+    <p id="hint" class="hint"></p>
+  </section>
+  <aside>
+    <div class="card">
+      <div id="tabs" class="tabs"></div>
+      <div class="stats">
+        <div><small id="cl">Reps</small><b id="count">0</b></div>
+        <div><small>Form accuracy</small><b id="acc">100%</b></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>History</h3>
+      <table><thead><tr><th>Date</th><th>Exercise</th><th>Result</th><th>Form</th></tr></thead><tbody id="hist"></tbody></table>
+      <button id="clr" class="link">Clear history</button>
+    </div>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
